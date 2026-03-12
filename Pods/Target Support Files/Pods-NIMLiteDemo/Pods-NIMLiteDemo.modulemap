@@ -1,0 +1,6 @@
+framework module Pods_NIMLiteDemo {
+  umbrella header "Pods-NIMLiteDemo-umbrella.h"
+
+  export *
+  module * { export * }
+}

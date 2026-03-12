@@ -1,0 +1,23 @@
+PODS:
+  - NIMSDK_LITE (10.9.76):
+    - NIMSDK_LITE/NOS (= 10.9.76)
+    - YXArtemis_XCFramework
+  - NIMSDK_LITE/NOS (10.9.76):
+    - YXArtemis_XCFramework
+  - YXArtemis_XCFramework (1.1.6)
+
+DEPENDENCIES:
+  - NIMSDK_LITE (~> 10.9.76)
+
+SPEC REPOS:
+  trunk:
+    - NIMSDK_LITE
+    - YXArtemis_XCFramework
+
+SPEC CHECKSUMS:
+  NIMSDK_LITE: 23ec9722b58cf4cdc44c67f866613e59f9d63694
+  YXArtemis_XCFramework: d9a8b9439d7a6c757ed00ada53a6d2dd9b13f9c7
+
+PODFILE CHECKSUM: 1d0726569e0195a2683c2a12b4d49bc84650fa2c
+
+COCOAPODS: 1.13.0

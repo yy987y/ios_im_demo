@@ -1,0 +1,16 @@
+.DS_Store
+**/*.xcuserstate
+**/*.xcscmblueprint
+**/*.hmap
+**/*.hmap
+**/*.ipa
+**/*.dSYM.zip
+**/*.dSYM
+**/* Pods/
+**/.bundle
+**/*.xccheckout
+**/*.moved-aside
+**/*.xcuserstate
+**/*.xcscmblueprint
+**/xcuserdata
+**/.generated

@@ -1,0 +1,695 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		550D9BE68B0CCED8C185C31D5898A47E /* YXArtemis_XCFramework */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 07BAFBEAC20200789D0CC3827C37EE9D /* Build configuration list for PBXAggregateTarget "YXArtemis_XCFramework" */;
+			buildPhases = (
+				CEDF203F2903F02F0A9CB8356B10F300 /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+			);
+			name = YXArtemis_XCFramework;
+		};
+		B55FE563084BF0B9075BB021711E7555 /* NIMSDK_LITE */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 761E90C9E32D2930A2C633B8417EC868 /* Build configuration list for PBXAggregateTarget "NIMSDK_LITE" */;
+			buildPhases = (
+				F8F28234921A5564EF6D561250E6B5D0 /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				60A21928C8A86991CDE85BF9AA5E1A43 /* PBXTargetDependency */,
+			);
+			name = NIMSDK_LITE;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		17D9CF54E08630D64C0CC6A1354441BC /* Pods-NIMLiteDemo-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D8C61BFB6257409EDFF978B8DA5E997F /* Pods-NIMLiteDemo-dummy.m */; };
+		A8D17364189487A8DC05DDF7F36E93B1 /* Pods-NIMLiteDemo-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = CEFFAD9C10029E20AB28316E8C062808 /* Pods-NIMLiteDemo-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C963B7B63BD5C43E65C30FE4FD33A575 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		18A210CF483731FFD9E4F65290F47E17 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 550D9BE68B0CCED8C185C31D5898A47E;
+			remoteInfo = YXArtemis_XCFramework;
+		};
+		3A45BE3633997412DC213E75208F0D98 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 550D9BE68B0CCED8C185C31D5898A47E;
+			remoteInfo = YXArtemis_XCFramework;
+		};
+		A4AD9D4A936A5EA0B86D9AF11109E6F7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B55FE563084BF0B9075BB021711E7555;
+			remoteInfo = NIMSDK_LITE;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0428A62A14FB54F7587FF198EECB3791 /* YXArtemis_XCFramework.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YXArtemis_XCFramework.debug.xcconfig; sourceTree = "<group>"; };
+		136C61C275DD1D1418BC4731EAF5709B /* YXArtemis_XCFramework-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "YXArtemis_XCFramework-xcframeworks.sh"; sourceTree = "<group>"; };
+		1790F07CEF54D012FE27E86766F74505 /* Pods-NIMLiteDemo-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-NIMLiteDemo-frameworks.sh"; sourceTree = "<group>"; };
+		1FC5AD42C54ECC711FB79A0EC4EC5BEB /* NIMSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = NIMSDK.xcframework; path = NIMSDK/NIMSDK.xcframework; sourceTree = "<group>"; };
+		23C18CD8BDEA6331910C1FAE4497EC70 /* NIMSDK_LITE-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "NIMSDK_LITE-xcframeworks.sh"; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3F76307C961EBC3712078088C6881EF2 /* NIMSDK_LITE.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = NIMSDK_LITE.debug.xcconfig; sourceTree = "<group>"; };
+		4A67F7C914559BF6154F16A538D53A75 /* Pods-NIMLiteDemo-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-NIMLiteDemo-Info.plist"; sourceTree = "<group>"; };
+		5148B44B50DBE6B1473FA335DDCED1C4 /* Pods-NIMLiteDemo.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-NIMLiteDemo.modulemap"; sourceTree = "<group>"; };
+		58270B4B450D66D5CFF32B09D12990C2 /* Pods-NIMLiteDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-NIMLiteDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		766F01463EF6B509EBC36FC4CC5F11DD /* YXArtemis.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = YXArtemis.xcframework; sourceTree = "<group>"; };
+		7903CC45F5E042A1B3FEF1A69F07A83A /* NIMSDK_LITE.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = NIMSDK_LITE.release.xcconfig; sourceTree = "<group>"; };
+		82FC8E45B8E59B99E66BF8424EB0A868 /* Pods-NIMLiteDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-NIMLiteDemo.release.xcconfig"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		C5E8A2ED3A6A9B83E2E17FB934D8007E /* NIMSocketRocket.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = NIMSocketRocket.xcframework; path = NIMSDK/NIMSocketRocket.xcframework; sourceTree = "<group>"; };
+		CE878150B4DADD811299D9E3D7B4372F /* YXArtemis_XCFramework.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YXArtemis_XCFramework.release.xcconfig; sourceTree = "<group>"; };
+		CEFFAD9C10029E20AB28316E8C062808 /* Pods-NIMLiteDemo-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-NIMLiteDemo-umbrella.h"; sourceTree = "<group>"; };
+		D46E733D3DAA0FF89258A8F9C6AD5921 /* Pods-NIMLiteDemo-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-NIMLiteDemo-acknowledgements.plist"; sourceTree = "<group>"; };
+		D8C61BFB6257409EDFF978B8DA5E997F /* Pods-NIMLiteDemo-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-NIMLiteDemo-dummy.m"; sourceTree = "<group>"; };
+		E365C8B61B88159592E104895C9AB000 /* NIMQuic.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = NIMQuic.xcframework; path = NIMSDK/NIMQuic.xcframework; sourceTree = "<group>"; };
+		E3B4C849960341CB8AA2016EB9FD0E8C /* NIMNOS.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = NIMNOS.xcframework; path = NIMSDK/NIMNOS.xcframework; sourceTree = "<group>"; };
+		F1866D0B0864D0AF5ADA39755BF6EFE6 /* Pods-NIMLiteDemo */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-NIMLiteDemo"; path = Pods_NIMLiteDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F3A1A6782DF991F1B45B775746049262 /* Pods-NIMLiteDemo-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-NIMLiteDemo-acknowledgements.markdown"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1176FAC6796F1C4500F8B1A981C11DCA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C963B7B63BD5C43E65C30FE4FD33A575 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		14DDBC60605A11B69792E608884A6EDE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				766F01463EF6B509EBC36FC4CC5F11DD /* YXArtemis.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		226959B798EDB30295E657544FFB46FE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F0EA4519F4163AFC66BDC359DB939849 /* NIMSDK_LITE */,
+				E95AE0B48BBF811C171CF1B8749AC004 /* YXArtemis_XCFramework */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		237A81B2D35062EE73826CD6EE888F5D /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				23C18CD8BDEA6331910C1FAE4497EC70 /* NIMSDK_LITE-xcframeworks.sh */,
+				3F76307C961EBC3712078088C6881EF2 /* NIMSDK_LITE.debug.xcconfig */,
+				7903CC45F5E042A1B3FEF1A69F07A83A /* NIMSDK_LITE.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/NIMSDK_LITE";
+			sourceTree = "<group>";
+		};
+		279AD14F8E1F01377D65196D5590936A /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				D7BE1139F9B065F04F5595BD6283C174 /* Pods-NIMLiteDemo */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		7D41E79F70AF8D8642A65464E3A16B97 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				136C61C275DD1D1418BC4731EAF5709B /* YXArtemis_XCFramework-xcframeworks.sh */,
+				0428A62A14FB54F7587FF198EECB3791 /* YXArtemis_XCFramework.debug.xcconfig */,
+				CE878150B4DADD811299D9E3D7B4372F /* YXArtemis_XCFramework.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/YXArtemis_XCFramework";
+			sourceTree = "<group>";
+		};
+		823CBBA6AE60CC130C43477FE9A7FD32 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F1866D0B0864D0AF5ADA39755BF6EFE6 /* Pods-NIMLiteDemo */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9681122C02A2EBEDD83319E1E99FDECB /* NOS */ = {
+			isa = PBXGroup;
+			children = (
+				B76047582B58B5660D2D4FD6FEB95233 /* Frameworks */,
+			);
+			name = NOS;
+			sourceTree = "<group>";
+		};
+		B76047582B58B5660D2D4FD6FEB95233 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E3B4C849960341CB8AA2016EB9FD0E8C /* NIMNOS.xcframework */,
+				E365C8B61B88159592E104895C9AB000 /* NIMQuic.xcframework */,
+				1FC5AD42C54ECC711FB79A0EC4EC5BEB /* NIMSDK.xcframework */,
+				C5E8A2ED3A6A9B83E2E17FB934D8007E /* NIMSocketRocket.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				226959B798EDB30295E657544FFB46FE /* Pods */,
+				823CBBA6AE60CC130C43477FE9A7FD32 /* Products */,
+				279AD14F8E1F01377D65196D5590936A /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D7BE1139F9B065F04F5595BD6283C174 /* Pods-NIMLiteDemo */ = {
+			isa = PBXGroup;
+			children = (
+				5148B44B50DBE6B1473FA335DDCED1C4 /* Pods-NIMLiteDemo.modulemap */,
+				F3A1A6782DF991F1B45B775746049262 /* Pods-NIMLiteDemo-acknowledgements.markdown */,
+				D46E733D3DAA0FF89258A8F9C6AD5921 /* Pods-NIMLiteDemo-acknowledgements.plist */,
+				D8C61BFB6257409EDFF978B8DA5E997F /* Pods-NIMLiteDemo-dummy.m */,
+				1790F07CEF54D012FE27E86766F74505 /* Pods-NIMLiteDemo-frameworks.sh */,
+				4A67F7C914559BF6154F16A538D53A75 /* Pods-NIMLiteDemo-Info.plist */,
+				CEFFAD9C10029E20AB28316E8C062808 /* Pods-NIMLiteDemo-umbrella.h */,
+				58270B4B450D66D5CFF32B09D12990C2 /* Pods-NIMLiteDemo.debug.xcconfig */,
+				82FC8E45B8E59B99E66BF8424EB0A868 /* Pods-NIMLiteDemo.release.xcconfig */,
+			);
+			name = "Pods-NIMLiteDemo";
+			path = "Target Support Files/Pods-NIMLiteDemo";
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E95AE0B48BBF811C171CF1B8749AC004 /* YXArtemis_XCFramework */ = {
+			isa = PBXGroup;
+			children = (
+				14DDBC60605A11B69792E608884A6EDE /* Frameworks */,
+				7D41E79F70AF8D8642A65464E3A16B97 /* Support Files */,
+			);
+			name = YXArtemis_XCFramework;
+			path = YXArtemis_XCFramework;
+			sourceTree = "<group>";
+		};
+		F0EA4519F4163AFC66BDC359DB939849 /* NIMSDK_LITE */ = {
+			isa = PBXGroup;
+			children = (
+				9681122C02A2EBEDD83319E1E99FDECB /* NOS */,
+				237A81B2D35062EE73826CD6EE888F5D /* Support Files */,
+			);
+			name = NIMSDK_LITE;
+			path = NIMSDK_LITE;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		C63CAA6B924836815D4CD10B06DC6913 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8D17364189487A8DC05DDF7F36E93B1 /* Pods-NIMLiteDemo-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		004735C60E865F451D036F66CFA785D0 /* Pods-NIMLiteDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1AD019B5B302B677D5888EEDED4C46A5 /* Build configuration list for PBXNativeTarget "Pods-NIMLiteDemo" */;
+			buildPhases = (
+				C63CAA6B924836815D4CD10B06DC6913 /* Headers */,
+				6CB3F2F61EDBAE6F16DEE17F07BEC1B6 /* Sources */,
+				1176FAC6796F1C4500F8B1A981C11DCA /* Frameworks */,
+				4E839CE99FA7E232CE37BDA86EA21263 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5A277B9F47E8773E2B65D3B74FEE63AB /* PBXTargetDependency */,
+				A4F588555069F3CD764F0A4448D60D8A /* PBXTargetDependency */,
+			);
+			name = "Pods-NIMLiteDemo";
+			productName = Pods_NIMLiteDemo;
+			productReference = F1866D0B0864D0AF5ADA39755BF6EFE6 /* Pods-NIMLiteDemo */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 823CBBA6AE60CC130C43477FE9A7FD32 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B55FE563084BF0B9075BB021711E7555 /* NIMSDK_LITE */,
+				004735C60E865F451D036F66CFA785D0 /* Pods-NIMLiteDemo */,
+				550D9BE68B0CCED8C185C31D5898A47E /* YXArtemis_XCFramework */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4E839CE99FA7E232CE37BDA86EA21263 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		CEDF203F2903F02F0A9CB8356B10F300 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/YXArtemis_XCFramework/YXArtemis_XCFramework-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/YXArtemis_XCFramework/YXArtemis_XCFramework-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/YXArtemis_XCFramework/YXArtemis_XCFramework-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F8F28234921A5564EF6D561250E6B5D0 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/NIMSDK_LITE/NIMSDK_LITE-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/NIMSDK_LITE/NIMSDK_LITE-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/NIMSDK_LITE/NIMSDK_LITE-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6CB3F2F61EDBAE6F16DEE17F07BEC1B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17D9CF54E08630D64C0CC6A1354441BC /* Pods-NIMLiteDemo-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5A277B9F47E8773E2B65D3B74FEE63AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NIMSDK_LITE;
+			target = B55FE563084BF0B9075BB021711E7555 /* NIMSDK_LITE */;
+			targetProxy = A4AD9D4A936A5EA0B86D9AF11109E6F7 /* PBXContainerItemProxy */;
+		};
+		60A21928C8A86991CDE85BF9AA5E1A43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YXArtemis_XCFramework;
+			target = 550D9BE68B0CCED8C185C31D5898A47E /* YXArtemis_XCFramework */;
+			targetProxy = 18A210CF483731FFD9E4F65290F47E17 /* PBXContainerItemProxy */;
+		};
+		A4F588555069F3CD764F0A4448D60D8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YXArtemis_XCFramework;
+			target = 550D9BE68B0CCED8C185C31D5898A47E /* YXArtemis_XCFramework */;
+			targetProxy = 3A45BE3633997412DC213E75208F0D98 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		15D33E622C8EA0ED49462B2C963FF681 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0428A62A14FB54F7587FF198EECB3791 /* YXArtemis_XCFramework.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2B9E26EAE2CD392AD762421F663075A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		31324239A81AF53E48053403FAC2FE3E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 58270B4B450D66D5CFF32B09D12990C2 /* Pods-NIMLiteDemo.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-NIMLiteDemo/Pods-NIMLiteDemo-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-NIMLiteDemo/Pods-NIMLiteDemo.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5456D9F44F6F888557D63ED17FCB9C3B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 82FC8E45B8E59B99E66BF8424EB0A868 /* Pods-NIMLiteDemo.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-NIMLiteDemo/Pods-NIMLiteDemo-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-NIMLiteDemo/Pods-NIMLiteDemo.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		63FAF33E1C55B71A5F5A8B3CC8749F99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		98034543956AAB264E00B44397636C64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CE878150B4DADD811299D9E3D7B4372F /* YXArtemis_XCFramework.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AAF4765822AD0DE3817E8B2639B10184 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7903CC45F5E042A1B3FEF1A69F07A83A /* NIMSDK_LITE.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BDF454390C0FE80868A93998EBD460C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F76307C961EBC3712078088C6881EF2 /* NIMSDK_LITE.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		07BAFBEAC20200789D0CC3827C37EE9D /* Build configuration list for PBXAggregateTarget "YXArtemis_XCFramework" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15D33E622C8EA0ED49462B2C963FF681 /* Debug */,
+				98034543956AAB264E00B44397636C64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1AD019B5B302B677D5888EEDED4C46A5 /* Build configuration list for PBXNativeTarget "Pods-NIMLiteDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31324239A81AF53E48053403FAC2FE3E /* Debug */,
+				5456D9F44F6F888557D63ED17FCB9C3B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B9E26EAE2CD392AD762421F663075A1 /* Debug */,
+				63FAF33E1C55B71A5F5A8B3CC8749F99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		761E90C9E32D2930A2C633B8417EC868 /* Build configuration list for PBXAggregateTarget "NIMSDK_LITE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDF454390C0FE80868A93998EBD460C4 /* Debug */,
+				AAF4765822AD0DE3817E8B2639B10184 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
