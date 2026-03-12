@@ -10,6 +10,8 @@
 		1A1A1A1A1A1A1A1A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A2A2A2A2A2A2A2A /* AppDelegate.swift */; };
 		208635302048718D8826DFFC /* Pods_NIMLiteDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA53CF19B7A7923146F65790 /* Pods_NIMLiteDemo.framework */; };
 		A829E4E92F6137A700EC1A99 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A829E4E82F6137A700EC1A99 /* ViewController.swift */; };
+		B1B1B1B1B1B1B1B1 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B2B2B2B2B2B2B2 /* SceneDelegate.swift */; };
+		C1C1C1C1C1C1C1C1 /* NIMService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C2C2C2C2C2C2C2 /* NIMService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -18,6 +20,8 @@
 		2A2A2A2A2A2A2A2A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		2C2C2C2C2C2C2C2C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A829E4E82F6137A700EC1A99 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		B2B2B2B2B2B2B2B2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C2C2C2C2C2C2C2C2 /* NIMService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NIMService.swift; sourceTree = "<group>"; };
 		D1B75E85AF931EBDFFF5E8F1 /* Pods-NIMLiteDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NIMLiteDemo.release.xcconfig"; path = "Target Support Files/Pods-NIMLiteDemo/Pods-NIMLiteDemo.release.xcconfig"; sourceTree = "<group>"; };
 		DA53CF19B7A7923146F65790 /* Pods_NIMLiteDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NIMLiteDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -57,6 +61,8 @@
 			isa = PBXGroup;
 			children = (
 				2A2A2A2A2A2A2A2A /* AppDelegate.swift */,
+				B2B2B2B2B2B2B2B2 /* SceneDelegate.swift */,
+				C2C2C2C2C2C2C2C2 /* NIMService.swift */,
 				A829E4E82F6137A700EC1A99 /* ViewController.swift */,
 				2C2C2C2C2C2C2C2C /* Info.plist */,
 			);
@@ -185,6 +191,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				A829E4E92F6137A700EC1A99 /* ViewController.swift in Sources */,
+				B1B1B1B1B1B1B1B1 /* SceneDelegate.swift in Sources */,
+				C1C1C1C1C1C1C1C1 /* NIMService.swift in Sources */,
 				1A1A1A1A1A1A1A1A /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -244,7 +252,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -301,7 +309,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;

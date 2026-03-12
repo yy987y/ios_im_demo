@@ -1,4 +1,4 @@
-platform :ios, '12.0'
+platform :ios, '15.6'
 use_frameworks!
 
 target 'NIMLiteDemo' do
